@@ -143,3 +143,6 @@ dmypy.json
 Thumbs.db
 ehthumbs.db
 Desktop.ini
+
+# App specific
+tasks.json
